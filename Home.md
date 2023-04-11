@@ -15,3 +15,7 @@ docker run --rm \
     composer:2.5 \
     composer create laravel/laravel . --ignore-platform-reqs
 ```
+
+```shell
+docker container run -d -p 8080:3000 -v $(pwd):/var/www -w /var/www node /bin/bash -c "npm install && npm start"
+```
